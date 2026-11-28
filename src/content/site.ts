@@ -648,6 +648,6 @@ export const site = {
     href: "/CV_Showrov_Azam.pdf",
     downloadFileName: "CV_Showrov_Azam.pdf",
     googleDriveUrl:
-      "https://drive.google.com/file/d/1008Gl39Iye0YhQbfk_Pe0BO3B_FTJT97/view?usp=drive_link",
+      "https://drive.google.com/file/d/1tJBwdhlyF4xzNIG71dd7h4opV4nNWX6B/view?usp=sharing",
   },
 };
