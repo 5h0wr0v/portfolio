@@ -424,20 +424,6 @@ export default function Home() {
             <p className="mt-1 text-slate-500">
               All rights reserved.
             </p>
-
-            {/* View-Only Academic Visitor Counter */}
-            <div className="mt-4 flex items-center justify-center gap-2">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
-                src="https://komarev.com/ghpvc/?username=5h0wr0v-academic-portfolio&label=ACADEMIC+VIEWS&color=002147&style=flat"
-                alt="Academic Page Views Counter"
-                className="inline-block h-5 transition-opacity hover:opacity-90"
-                onError={(e) => {
-                  e.currentTarget.style.display = "none";
-                }}
-              />
-            </div>
-
             <p className="mt-3 text-slate-400">
               © {new Date().getFullYear()} Showrov Azam · Personal Academic Webpage
             </p>
